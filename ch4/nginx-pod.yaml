@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  annotations:
+    description: "This is a simple Nginx pod for demonstration purposes."
+  name: nginx-pod
+  labels:
+    environment: prod
+    tier: frontend
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx:latest
